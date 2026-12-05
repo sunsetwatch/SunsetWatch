@@ -1,7 +1,7 @@
 {
   "ai_assisted_notice": "Structured summaries are AI-assisted and deterministically verified against official primary sources.",
   "brand": "SunsetWatch",
-  "record_count": 55,
+  "record_count": 56,
   "records": [
     {
       "record_id": "8fee0a879d6015cf1349879b8a9b615f5c78e047bac009ab3bf04a578e9cf6ef",
@@ -244,6 +244,28 @@
       "published_at": "2026-12-02T05:52:03Z",
       "created_at": "2026-12-02T05:52:18Z",
       "slug": "azure-functions-2027-09-01-bbbff7"
+    },
+    {
+      "record_id": "4b81d4cb1ff99b85146c82ea939488fd3edc6dc3043a6ca49c4141e13964963e",
+      "item_id": "b13be6507481c0eb0453ec0bdb76814d3239a3283851ed796189d9b96db66ab7",
+      "source_id": "gcp-release-notes",
+      "vendor": "gcp",
+      "product": "Agent Platform Workbench / Vertex AI Workbench",
+      "title": "Removed the legacy Gemini CLI and JupyterLab launcher extension; HAProxy binary removed from ray-haproxy wheel",
+      "severity": "BREAKING",
+      "affected_versions": "",
+      "effective_date": "2026-12-01",
+      "has_explicit_date": true,
+      "summary": "Legacy Gemini CLI and its JupyterLab launcher extension were removed, and the HAProxy binary previously bundled with ray-haproxy is no longer in the base environment, requiring a user-provided haproxy for the opt-in proxy.",
+      "action_required": "Stop relying on the legacy Gemini CLI and its JupyterLab launcher; migrate to supported alternatives. If using Ray Serve’s opt-in HAProxy proxy, ensure a haproxy binary is available on PATH or set RAY_SERVE_HAPROXY_BINARY_PATH.",
+      "source_quote": "Deprecated Removed the legacy Gemini CLI and its JupyterLab launcher extension.",
+      "source_url": "https://docs.cloud.google.com/release-notes#December_01_2026",
+      "confidence": 0.74,
+      "pass2_verified": true,
+      "ai_assisted_summary": true,
+      "published_at": "2026-12-01T08:00:00Z",
+      "created_at": "2026-12-05T05:35:46Z",
+      "slug": "gcp-agent-platform-workbench-vertex-ai-workbench-2026-12-01-4b81d4"
     },
     {
       "record_id": "bdf5d77b902a20fef4a6b8923cbd82df427acff37d74256ad245f1279c110bb9",
