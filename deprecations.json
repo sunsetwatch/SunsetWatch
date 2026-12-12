@@ -445,6 +445,28 @@
       "slug": "azure-functions-2027-09-01-bbbff7"
     },
     {
+      "record_id": "668c25743d564980b47cfa1478277bad0fbf5cde6928760ff9135c4920d13f5f",
+      "item_id": "c60fbd305a1dc7daf38f45a3075142da3a404f4fb62e78e19fdd238f1365e1df",
+      "source_id": "gcp-release-notes",
+      "vendor": "gcp",
+      "product": "Agent Platform Workbench",
+      "title": "Change 20261201-2230-rc0 Release",
+      "severity": "BREAKING",
+      "affected_versions": "20261201-2230-rc0",
+      "effective_date": "2026-12-01",
+      "has_explicit_date": false,
+      "summary": "Removed the legacy Gemini CLI and its JupyterLab launcher extension.",
+      "action_required": "Review the official vendor notice and audit affected usage.",
+      "source_quote": "Removed the legacy Gemini CLI and its JupyterLab launcher extension.",
+      "source_url": "https://docs.cloud.google.com/release-notes#December_01_2026",
+      "confidence": 0.99,
+      "pass2_verified": true,
+      "ai_assisted_summary": true,
+      "published_at": "2026-12-01T08:00:00Z",
+      "created_at": "2026-12-12T03:47:18Z",
+      "slug": "gcp-agent-platform-workbench-2026-12-01-668c25"
+    },
+    {
       "record_id": "4b81d4cb1ff99b85146c82ea939488fd3edc6dc3043a6ca49c4141e13964963e",
       "item_id": "b13be6507481c0eb0453ec0bdb76814d3239a3283851ed796189d9b96db66ab7",
       "source_id": "gcp-release-notes",
@@ -2504,40 +2526,6 @@
         "date_certainty": "confirmed",
         "replacement": "gpt-live-transcribe or gpt-transcribe",
         "evidence": "Shutdown date: Feb 26, 2027 • Affected model: gpt-4o-transcribe • Status: Deprecated • Recommended replacement: gpt-live-transcribe or gpt-transcribe • Notice date: Aug 26, 2026"
-      }
-    },
-    {
-      "record_id": "06723c9618950f0bd77dfd45f88c8584072b554dc2ce9741b57b8d4754924747",
-      "item_id": "",
-      "source_id": "openai-deprecations",
-      "vendor": "openai",
-      "product": "/v1/audio/translations",
-      "title": "/v1/audio/translations deprecated",
-      "severity": "DEPRECATION",
-      "affected_versions": "/v1/audio/translations",
-      "effective_date": "2027-02-26",
-      "has_explicit_date": true,
-      "summary": "Shutdown date: Feb 26, 2027 • Affected feature or endpoint: /v1/audio/translations • Status: Deprecated • Recommended replacement: /v1/realtime/translations • Notice date: Aug 26, 2026",
-      "action_required": "Vendor guidance: /v1/realtime/translations",
-      "source_quote": "Shutdown date: Feb 26, 2027 • Affected feature or endpoint: /v1/audio/translations • Status: Deprecated • Recommended replacement: /v1/realtime/translations • Notice date: Aug 26, 2026",
-      "source_url": "https://developers.openai.com/api/docs/deprecations#feature-and-endpoint-deprecations",
-      "confidence": 1,
-      "pass2_verified": false,
-      "ai_assisted_summary": false,
-      "published_at": "2026-08-26T00:00:00Z",
-      "created_at": "2026-12-08T04:10:07Z",
-      "slug": "openai-deprecations-06723c9618950f0b",
-      "lifecycle": {
-        "source_url": "https://developers.openai.com/api/docs/deprecations#feature-and-endpoint-deprecations",
-        "platform": "openai-api",
-        "kind": "feature",
-        "subject_id": "/v1/audio/translations",
-        "status": "deprecated",
-        "notice_date": "2026-08-26",
-        "effective_date": "2027-02-26",
-        "date_certainty": "confirmed",
-        "replacement": "/v1/realtime/translations",
-        "evidence": "Shutdown date: Feb 26, 2027 • Affected feature or endpoint: /v1/audio/translations • Status: Deprecated • Recommended replacement: /v1/realtime/translations • Notice date: Aug 26, 2026"
       }
     }
   ]
