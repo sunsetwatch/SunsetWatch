@@ -27,6 +27,28 @@
       "slug": "shopify-app-store-2027-01-15-717030"
     },
     {
+      "record_id": "c6a288208ce4a671e0afba3bc98c8d39b64310879911641ad4bffd530dabe9d2",
+      "item_id": "9795550378d5acb9c0158a1417b5298b196dea0fe2cdd6dda39b79a9a28d90fe",
+      "source_id": "gcp-release-notes",
+      "vendor": "gcp",
+      "product": "Gemini Enterprise Agent Platform",
+      "title": "Semantic governance policies are generally available (GA)",
+      "severity": "PRICING",
+      "affected_versions": "",
+      "effective_date": "2026-12-11",
+      "has_explicit_date": false,
+      "summary": "Starting with this release, active semantic governance policy engine usage is billed.",
+      "action_required": "Review the official vendor notice and audit affected usage.",
+      "source_quote": "Starting with this release, active semantic governance policy engine usage is billed.",
+      "source_url": "https://docs.cloud.google.com/release-notes#December_11_2026",
+      "confidence": 0.99,
+      "pass2_verified": false,
+      "ai_assisted_summary": true,
+      "published_at": "2026-12-11T08:00:00Z",
+      "created_at": "2026-12-12T09:47:17Z",
+      "slug": "gcp-gemini-enterprise-agent-platform-2026-12-11-c6a288"
+    },
+    {
       "record_id": "58e5336941628f06544cd6752e45bc59e4912ff8b3243733c5e2c6f618abed42",
       "item_id": "93b038bee613ef91ea64c7a3a46cb78f4229ed5092056e95b12784be53abacce",
       "source_id": "cloudflare-changelog",
@@ -2492,40 +2514,6 @@
         "date_certainty": "confirmed",
         "replacement": "The most capable cyber model available to you.",
         "evidence": "Shutdown date: Oct 1, 2026 • Affected model or feature: gpt-5.4-cyber • Listed replacement: The most capable cyber model available to you. • Notice date: Sep 11, 2026"
-      }
-    },
-    {
-      "record_id": "04695e8e6386a80b686bea0841a8ccabbe313868bcaf095ae23162d56398e9b5",
-      "item_id": "",
-      "source_id": "openai-deprecations",
-      "vendor": "openai",
-      "product": "gpt-4o-transcribe",
-      "title": "gpt-4o-transcribe deprecated",
-      "severity": "DEPRECATION",
-      "affected_versions": "gpt-4o-transcribe",
-      "effective_date": "2027-02-26",
-      "has_explicit_date": true,
-      "summary": "Shutdown date: Feb 26, 2027 • Affected model: gpt-4o-transcribe • Status: Deprecated • Recommended replacement: gpt-live-transcribe or gpt-transcribe • Notice date: Aug 26, 2026",
-      "action_required": "Vendor guidance: gpt-live-transcribe or gpt-transcribe",
-      "source_quote": "Shutdown date: Feb 26, 2027 • Affected model: gpt-4o-transcribe • Status: Deprecated • Recommended replacement: gpt-live-transcribe or gpt-transcribe • Notice date: Aug 26, 2026",
-      "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
-      "confidence": 1,
-      "pass2_verified": false,
-      "ai_assisted_summary": false,
-      "published_at": "2026-08-26T00:00:00Z",
-      "created_at": "2026-12-08T04:10:07Z",
-      "slug": "openai-deprecations-04695e8e6386a80b",
-      "lifecycle": {
-        "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
-        "platform": "openai-api",
-        "kind": "model",
-        "subject_id": "gpt-4o-transcribe",
-        "status": "deprecated",
-        "notice_date": "2026-08-26",
-        "effective_date": "2027-02-26",
-        "date_certainty": "confirmed",
-        "replacement": "gpt-live-transcribe or gpt-transcribe",
-        "evidence": "Shutdown date: Feb 26, 2027 • Affected model: gpt-4o-transcribe • Status: Deprecated • Recommended replacement: gpt-live-transcribe or gpt-transcribe • Notice date: Aug 26, 2026"
       }
     }
   ]
