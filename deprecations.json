@@ -521,9 +521,9 @@
       "affected_versions": "gpt-realtime-2",
       "effective_date": "2027-06-01",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Jun 1, 2027 • Affected model: gpt-realtime-2 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1 • Notice date: Dec 1, 2026",
+      "summary": "Shutdown date: Jun 1, 2027 • Affected model: \u003ca id=\"2026-12-01-gpt-realtime-2\"\u003e\u003c/a\u003egpt-realtime-2 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1 • Notice date: Dec 1, 2026",
       "action_required": "Vendor guidance: gpt-realtime-2.1",
-      "source_quote": "Shutdown date: Jun 1, 2027 • Affected model: gpt-realtime-2 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1 • Notice date: Dec 1, 2026",
+      "source_quote": "Shutdown date: Jun 1, 2027 • Affected model: \u003ca id=\"2026-12-01-gpt-realtime-2\"\u003e\u003c/a\u003egpt-realtime-2 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1 • Notice date: Dec 1, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -541,7 +541,7 @@
         "effective_date": "2027-06-01",
         "date_certainty": "confirmed",
         "replacement": "gpt-realtime-2.1",
-        "evidence": "Shutdown date: Jun 1, 2027 • Affected model: gpt-realtime-2 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1 • Notice date: Dec 1, 2026"
+        "evidence": "Shutdown date: Jun 1, 2027 • Affected model: \u003ca id=\"2026-12-01-gpt-realtime-2\"\u003e\u003c/a\u003egpt-realtime-2 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1 • Notice date: Dec 1, 2026"
       }
     },
     {
@@ -555,9 +555,9 @@
       "affected_versions": "gpt-live-1",
       "effective_date": "2027-06-01",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Jun 1, 2027 • Affected model: gpt-live-1 • Status: Deprecated • Recommended replacement: gpt-live-1.1 • Notice date: Dec 1, 2026",
+      "summary": "Shutdown date: Jun 1, 2027 • Affected model: \u003ca id=\"2026-12-01-gpt-live-1\"\u003e\u003c/a\u003egpt-live-1 • Status: Deprecated • Recommended replacement: gpt-live-1.1 • Notice date: Dec 1, 2026",
       "action_required": "Vendor guidance: gpt-live-1.1",
-      "source_quote": "Shutdown date: Jun 1, 2027 • Affected model: gpt-live-1 • Status: Deprecated • Recommended replacement: gpt-live-1.1 • Notice date: Dec 1, 2026",
+      "source_quote": "Shutdown date: Jun 1, 2027 • Affected model: \u003ca id=\"2026-12-01-gpt-live-1\"\u003e\u003c/a\u003egpt-live-1 • Status: Deprecated • Recommended replacement: gpt-live-1.1 • Notice date: Dec 1, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -575,7 +575,7 @@
         "effective_date": "2027-06-01",
         "date_certainty": "confirmed",
         "replacement": "gpt-live-1.1",
-        "evidence": "Shutdown date: Jun 1, 2027 • Affected model: gpt-live-1 • Status: Deprecated • Recommended replacement: gpt-live-1.1 • Notice date: Dec 1, 2026"
+        "evidence": "Shutdown date: Jun 1, 2027 • Affected model: \u003ca id=\"2026-12-01-gpt-live-1\"\u003e\u003c/a\u003egpt-live-1 • Status: Deprecated • Recommended replacement: gpt-live-1.1 • Notice date: Dec 1, 2026"
       }
     },
     {
@@ -1593,9 +1593,9 @@
       "affected_versions": "gpt-image-2",
       "effective_date": "2027-02-10",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Feb 10, 2027 • Affected model: gpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
+      "summary": "Shutdown date: Feb 10, 2027 • Affected model: \u003ca id=\"2026-11-10-gpt-image-2\"\u003e\u003c/a\u003egpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
       "action_required": "Vendor guidance: gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-      "source_quote": "Shutdown date: Feb 10, 2027 • Affected model: gpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
+      "source_quote": "Shutdown date: Feb 10, 2027 • Affected model: \u003ca id=\"2026-11-10-gpt-image-2\"\u003e\u003c/a\u003egpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -1613,7 +1613,7 @@
         "effective_date": "2027-02-10",
         "date_certainty": "confirmed",
         "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-        "evidence": "Shutdown date: Feb 10, 2027 • Affected model: gpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026"
+        "evidence": "Shutdown date: Feb 10, 2027 • Affected model: \u003ca id=\"2026-11-10-gpt-image-2\"\u003e\u003c/a\u003egpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026"
       }
     },
     {
@@ -1627,9 +1627,9 @@
       "affected_versions": "gpt-image-2-2026-04-21",
       "effective_date": "2027-02-10",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Feb 10, 2027 • Affected model: gpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
+      "summary": "Shutdown date: Feb 10, 2027 • Affected model: \u003ca id=\"2026-11-10-gpt-image-2\"\u003e\u003c/a\u003egpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
       "action_required": "Vendor guidance: gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-      "source_quote": "Shutdown date: Feb 10, 2027 • Affected model: gpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
+      "source_quote": "Shutdown date: Feb 10, 2027 • Affected model: \u003ca id=\"2026-11-10-gpt-image-2\"\u003e\u003c/a\u003egpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -1647,7 +1647,7 @@
         "effective_date": "2027-02-10",
         "date_certainty": "confirmed",
         "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-        "evidence": "Shutdown date: Feb 10, 2027 • Affected model: gpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026"
+        "evidence": "Shutdown date: Feb 10, 2027 • Affected model: \u003ca id=\"2026-11-10-gpt-image-2\"\u003e\u003c/a\u003egpt-image-2, gpt-image-2-2026-04-21 • Status: Deprecated • Recommended replacement: gpt-image-2.6-sunburst or gpt-image-2.6-flare • Notice date: Nov 10, 2026"
       }
     },
     {
@@ -1771,9 +1771,9 @@
       "affected_versions": "gpt-5.5-cyber-preview",
       "effective_date": "2027-02-01",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Feb 1, 2027 • Affected model: gpt-5.5-cyber-preview • Status: Deprecated • Recommended replacement: The most capable cyber model available to you. • Notice date: Nov 5, 2026",
+      "summary": "Shutdown date: Feb 1, 2027 • Affected model: \u003ca id=\"2026-11-05-gpt-55-cyber\"\u003e\u003c/a\u003egpt-5.5-cyber-preview • Status: Deprecated • Recommended replacement: The most capable cyber model available to you. • Notice date: Nov 5, 2026",
       "action_required": "Vendor guidance: The most capable cyber model available to you.",
-      "source_quote": "Shutdown date: Feb 1, 2027 • Affected model: gpt-5.5-cyber-preview • Status: Deprecated • Recommended replacement: The most capable cyber model available to you. • Notice date: Nov 5, 2026",
+      "source_quote": "Shutdown date: Feb 1, 2027 • Affected model: \u003ca id=\"2026-11-05-gpt-55-cyber\"\u003e\u003c/a\u003egpt-5.5-cyber-preview • Status: Deprecated • Recommended replacement: The most capable cyber model available to you. • Notice date: Nov 5, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -1791,7 +1791,7 @@
         "effective_date": "2027-02-01",
         "date_certainty": "confirmed",
         "replacement": "The most capable cyber model available to you.",
-        "evidence": "Shutdown date: Feb 1, 2027 • Affected model: gpt-5.5-cyber-preview • Status: Deprecated • Recommended replacement: The most capable cyber model available to you. • Notice date: Nov 5, 2026"
+        "evidence": "Shutdown date: Feb 1, 2027 • Affected model: \u003ca id=\"2026-11-05-gpt-55-cyber\"\u003e\u003c/a\u003egpt-5.5-cyber-preview • Status: Deprecated • Recommended replacement: The most capable cyber model available to you. • Notice date: Nov 5, 2026"
       }
     },
     {
@@ -1949,9 +1949,9 @@
       "affected_versions": "gpt-4o",
       "effective_date": "2027-01-14",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
+      "summary": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
       "action_required": "Vendor guidance: gpt-6-luna",
-      "source_quote": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
+      "source_quote": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -1969,7 +1969,7 @@
         "effective_date": "2027-01-14",
         "date_certainty": "confirmed",
         "replacement": "gpt-6-luna",
-        "evidence": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
+        "evidence": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
       }
     },
     {
@@ -2153,9 +2153,9 @@
       "affected_versions": "gpt-4o-2024-11-20",
       "effective_date": "2027-01-14",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
+      "summary": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
       "action_required": "Vendor guidance: gpt-6-luna",
-      "source_quote": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
+      "source_quote": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -2173,7 +2173,7 @@
         "effective_date": "2027-01-14",
         "date_certainty": "confirmed",
         "replacement": "gpt-6-luna",
-        "evidence": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
+        "evidence": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
       }
     },
     {
@@ -2187,9 +2187,9 @@
       "affected_versions": "gpt-4o-2024-08-06",
       "effective_date": "2027-01-14",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
+      "summary": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
       "action_required": "Vendor guidance: gpt-6-luna",
-      "source_quote": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
+      "source_quote": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -2207,7 +2207,7 @@
         "effective_date": "2027-01-14",
         "date_certainty": "confirmed",
         "replacement": "gpt-6-luna",
-        "evidence": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
+        "evidence": "Shutdown date: Jan 14, 2027 • Affected model: \u003ca id=\"2026-10-14-gpt-4-series-model-deprecations\"\u003e\u003c/a\u003egpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
       }
     },
     {
@@ -2289,9 +2289,9 @@
       "affected_versions": "tts-1",
       "effective_date": "2027-01-06",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Jan 6, 2027 • Affected model: tts-1 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1-mini • Notice date: Oct 1, 2026",
+      "summary": "Shutdown date: Jan 6, 2027 • Affected model: \u003ca id=\"2026-10-01-text-to-speech-models\"\u003e\u003c/a\u003etts-1 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1-mini • Notice date: Oct 1, 2026",
       "action_required": "Vendor guidance: gpt-realtime-2.1-mini",
-      "source_quote": "Shutdown date: Jan 6, 2027 • Affected model: tts-1 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1-mini • Notice date: Oct 1, 2026",
+      "source_quote": "Shutdown date: Jan 6, 2027 • Affected model: \u003ca id=\"2026-10-01-text-to-speech-models\"\u003e\u003c/a\u003etts-1 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1-mini • Notice date: Oct 1, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -2309,7 +2309,7 @@
         "effective_date": "2027-01-06",
         "date_certainty": "confirmed",
         "replacement": "gpt-realtime-2.1-mini",
-        "evidence": "Shutdown date: Jan 6, 2027 • Affected model: tts-1 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1-mini • Notice date: Oct 1, 2026"
+        "evidence": "Shutdown date: Jan 6, 2027 • Affected model: \u003ca id=\"2026-10-01-text-to-speech-models\"\u003e\u003c/a\u003etts-1 • Status: Deprecated • Recommended replacement: gpt-realtime-2.1-mini • Notice date: Oct 1, 2026"
       }
     },
     {
@@ -2493,9 +2493,9 @@
       "affected_versions": "gpt-5.3-codex",
       "effective_date": "2027-04-01",
       "has_explicit_date": true,
-      "summary": "Shutdown date: Apr 1, 2027 • Affected model: gpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026",
+      "summary": "Shutdown date: Apr 1, 2027 • Affected model: \u003ca id=\"2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano\"\u003e\u003c/a\u003egpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026",
       "action_required": "Vendor guidance: gpt-6.2-sol",
-      "source_quote": "Shutdown date: Apr 1, 2027 • Affected model: gpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026",
+      "source_quote": "Shutdown date: Apr 1, 2027 • Affected model: \u003ca id=\"2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano\"\u003e\u003c/a\u003egpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026",
       "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
       "confidence": 1,
       "pass2_verified": false,
@@ -2513,7 +2513,7 @@
         "effective_date": "2027-04-01",
         "date_certainty": "confirmed",
         "replacement": "gpt-6.2-sol",
-        "evidence": "Shutdown date: Apr 1, 2027 • Affected model: gpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026"
+        "evidence": "Shutdown date: Apr 1, 2027 • Affected model: \u003ca id=\"2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano\"\u003e\u003c/a\u003egpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026"
       }
     }
   ]
