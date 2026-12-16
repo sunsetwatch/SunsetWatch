@@ -1043,6 +1043,28 @@
       "slug": "shopify-graphql-admin-api-2026-11-20-0f9728"
     },
     {
+      "record_id": "997d18f83e8b88876b01a695570f794ab1647b7c12d21aff4174cbe18eace12c",
+      "item_id": "f5026d75c042c1f89429ffd539505021eaf6a9eb4446c44fa08e4fce2a66e217",
+      "source_id": "gcp-release-notes",
+      "vendor": "gcp",
+      "product": "Managed Service for Apache Airflow",
+      "title": "Managed Airflow service released new Managed Airflow versions addressing CVE-2026-114938 vulnerability.",
+      "severity": "SECURITY",
+      "affected_versions": "composer-2.5.3-* or earlier",
+      "effective_date": "2026-11-20",
+      "has_explicit_date": false,
+      "summary": "Managed Airflow service released new Managed Airflow versions addressing CVE-2026-114938 vulnerability.",
+      "action_required": "upgrade to the latest Gen 2 version, or migrate to Gen 3 versions",
+      "source_quote": "Managed Airflow service released new Managed Airflow versions addressing CVE-2026-114938 vulnerability. Users who want to eliminate scanner notifications about JVMs being vulnerable to CVE-2026-114938 in their Managed Airflow Gen 2 environments are requested to upgrade to the latest Gen 2 version",
+      "source_url": "https://docs.cloud.google.com/release-notes#November_20_2026",
+      "confidence": 0.99,
+      "pass2_verified": false,
+      "ai_assisted_summary": true,
+      "published_at": "2026-11-20T08:00:00Z",
+      "created_at": "2026-12-16T03:47:24Z",
+      "slug": "gcp-managed-service-for-apache-airflow-2026-11-20-997d18"
+    },
+    {
       "record_id": "6959d08290509854af22efcfe9b7f30f80ebdada2d6910f4ec3c144ec45d931c",
       "item_id": "5032aece816595dbe1bffe7cc38d38f3e117662472b3b9c85dd51dcc2d1a6530",
       "source_id": "gcp-release-notes",
@@ -2480,40 +2502,6 @@
         "date_certainty": "confirmed",
         "replacement": "gpt-6.2-sol",
         "evidence": "Shutdown date: Apr 1, 2027 • Affected model: gpt-5.1, gpt-5.1-2025-11-13 • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026"
-      }
-    },
-    {
-      "record_id": "ca923f3412e2b24cc0f7fcb337e6766f122319e5a879b816465a7bf00d41b660",
-      "item_id": "",
-      "source_id": "openai-deprecations",
-      "vendor": "openai",
-      "product": "gpt-5.3-codex",
-      "title": "gpt-5.3-codex deprecated",
-      "severity": "DEPRECATION",
-      "affected_versions": "gpt-5.3-codex",
-      "effective_date": "2027-04-01",
-      "has_explicit_date": true,
-      "summary": "Shutdown date: Apr 1, 2027 • Affected model: \u003ca id=\"2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano\"\u003e\u003c/a\u003egpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026",
-      "action_required": "Vendor guidance: gpt-6.2-sol",
-      "source_quote": "Shutdown date: Apr 1, 2027 • Affected model: \u003ca id=\"2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano\"\u003e\u003c/a\u003egpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026",
-      "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
-      "confidence": 1,
-      "pass2_verified": false,
-      "ai_assisted_summary": false,
-      "published_at": "2026-10-01T00:00:00Z",
-      "created_at": "2026-12-08T04:10:07Z",
-      "slug": "openai-deprecations-ca923f3412e2b24c",
-      "lifecycle": {
-        "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
-        "platform": "openai-api",
-        "kind": "model",
-        "subject_id": "gpt-5.3-codex",
-        "status": "deprecated",
-        "notice_date": "2026-10-01",
-        "effective_date": "2027-04-01",
-        "date_certainty": "confirmed",
-        "replacement": "gpt-6.2-sol",
-        "evidence": "Shutdown date: Apr 1, 2027 • Affected model: \u003ca id=\"2026-10-01-gpt-53-codex-gpt-51-gpt-54-nano\"\u003e\u003c/a\u003egpt-5.3-codex • Status: Deprecated • Recommended replacement: gpt-6.2-sol • Notice date: Oct 1, 2026"
       }
     }
   ]
