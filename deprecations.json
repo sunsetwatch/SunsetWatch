@@ -357,6 +357,28 @@
       "slug": "cloudflare-waf-2026-12-11-58e533"
     },
     {
+      "record_id": "20028ede32a2c817ba80b973f68ad49b31125ba65b7bf4e0dac394a59a53f312",
+      "item_id": "07333002f88400ffc117d18bad7125e2968ddb486fa8ec0ac31f088f19ba2da5",
+      "source_id": "gcp-release-notes",
+      "vendor": "gcp",
+      "product": "Managed Service for Apache Spark",
+      "title": "Lineage transport changes",
+      "severity": "BREAKING",
+      "affected_versions": "runtime versions 1.2.93 and 2.2.93",
+      "effective_date": "2026-12-10",
+      "has_explicit_date": false,
+      "summary": "Removed the datacatalog and kinesis lineage transport implementations and changed the default lineage transport from datacatalog to gcplineage",
+      "action_required": "Workloads that explicitly set spark.openlineage.transport.type=datacatalog or kinesis must migrate to gcplineage",
+      "source_quote": "Removed the datacatalog and kinesis lineage transport implementations and changed the default lineage transport from datacatalog to gcplineage .",
+      "source_url": "https://docs.cloud.google.com/release-notes#December_10_2026",
+      "confidence": 1,
+      "pass2_verified": true,
+      "ai_assisted_summary": true,
+      "published_at": "2026-12-10T08:00:00Z",
+      "created_at": "2027-01-02T15:47:53Z",
+      "slug": "gcp-managed-service-for-apache-spark-2026-12-10-20028e"
+    },
+    {
       "record_id": "e401c08776c524cd59c2bfc341774d96e693c46032f23f0c7b65f8bdaecc8bbf",
       "item_id": "e9a445d372a45ffd29c0721a4005fa1aa37229d47767d6fd8bf05f93a24ee8c5",
       "source_id": "postgresql-news",
@@ -2312,40 +2334,6 @@
         "date_certainty": "confirmed",
         "replacement": "gpt-6-luna",
         "evidence": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4.1, gpt-4.1-2025-04-14 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
-      }
-    },
-    {
-      "record_id": "c7d3eb4d31be6a8a8645c2755d98010ae9e6ec0e705c5ed8b1bff3657bf3ef6a",
-      "item_id": "",
-      "source_id": "openai-deprecations",
-      "vendor": "openai",
-      "product": "gpt-4o-mini",
-      "title": "gpt-4o-mini deprecated",
-      "severity": "DEPRECATION",
-      "affected_versions": "gpt-4o-mini",
-      "effective_date": "2027-01-14",
-      "has_explicit_date": true,
-      "summary": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o-mini, gpt-4o-mini-2024-07-18 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
-      "action_required": "Vendor guidance: gpt-6-luna",
-      "source_quote": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o-mini, gpt-4o-mini-2024-07-18 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026",
-      "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
-      "confidence": 1,
-      "pass2_verified": false,
-      "ai_assisted_summary": false,
-      "published_at": "2026-10-14T00:00:00Z",
-      "created_at": "2026-12-12T21:47:09Z",
-      "slug": "openai-deprecations-c7d3eb4d31be6a8a",
-      "lifecycle": {
-        "source_url": "https://developers.openai.com/api/docs/deprecations#upcoming-deprecations",
-        "platform": "openai-api",
-        "kind": "model",
-        "subject_id": "gpt-4o-mini",
-        "status": "deprecated",
-        "notice_date": "2026-10-14",
-        "effective_date": "2027-01-14",
-        "date_certainty": "confirmed",
-        "replacement": "gpt-6-luna",
-        "evidence": "Shutdown date: Jan 14, 2027 • Affected model: gpt-4o-mini, gpt-4o-mini-2024-07-18 • Status: Deprecated • Recommended replacement: gpt-6-luna • Notice date: Oct 14, 2026"
       }
     }
   ]
